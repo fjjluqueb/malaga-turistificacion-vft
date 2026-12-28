@@ -64,10 +64,8 @@
         "<strong>Lectura clave:</strong> Mientras 1.714 particulares representan el <strong>67,5%</strong> de los anfitriones pero apenas el <strong>28,2%</strong> de las viviendas, solo <strong>56 megatenedores (20+ pisos, el 2,2% de propietarios)</strong> acaparan <strong>2.003 viviendas (32,9%)</strong>.";
 
       const cats = [
-        "% de Viviendas VFT
-(6.086 pisos)",
-        "% de Propietarios
-(2.540 anfitriones)"
+        "% de Viviendas VFT (6.086 pisos)",
+        "% de Propietarios (2.540 anfitriones)"
       ];
 
       chartAct1.setOption(
