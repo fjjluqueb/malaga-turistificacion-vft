@@ -19,10 +19,10 @@
         <span class="brand-title">Turistificación y Vivienda en Málaga</span>
       </div>
       <nav class="topnav" aria-label="Secciones de la visualización">
-        <a href="#acto1">1. Concentración</a>
-        <a href="#acto2">2. Mapa Calle a Calle</a>
-        <a href="#acto3">3. Vulnerabilidad INE</a>
-        <a href="#acto4">4. Estructura Social</a>
+        <a href="#bloque1">1. Concentración</a>
+        <a href="#bloque2">2. Mapa Calle a Calle</a>
+        <a href="#bloque3">3. Vulnerabilidad INE</a>
+        <a href="#bloque4">4. Estructura Social</a>
         <button id="btnContrast" class="btn-contrast" type="button" aria-pressed="false" title="Activar modo alto contraste accesible">
           Alto Contraste
         </button>
@@ -33,11 +33,11 @@
   <!-- Portada Editorial (Hero) -->
   <section class="hero">
     <div class="container">
-      <p class="kicker">PROYECTO DE PERIODISMO DE DATOS Y ANALÍTICA URBANA · INSIDE AIRBNB + INE</p>
-      <h1>El fin del mito colaborativo en Málaga: cómo 56 megatenedores lideran la extracción de vivienda residencial</h1>
+      <p class="kicker">PRÁCTICA DE VISUALIZACIÓN DE DATOS · INSIDE AIRBNB + INE</p>
+      <h1>Quién está detrás de los pisos turísticos en Málaga: 56 grandes gestores concentran uno de cada tres alojamientos</h1>
       <p class="lead">
         Un análisis espacial y socioeconómico de las <strong>6.086 viviendas completas activas</strong> de corta estancia en Málaga.
-        Cruzamos la oferta real calle a calle con el <em>Atlas de Distribución de Renta de los Hogares (INE)</em> para responder
+        Se cruza la oferta real calle a calle con el <em>Atlas de Distribución de Renta de los Hogares (INE)</em> para responder
         quién controla el mercado, cómo ha evolucionado desde 2015 y qué barrios vulnerables soportan mayor tensión habitacional.
       </p>
 
@@ -67,20 +67,20 @@
     </div>
   </section>
 
-  <!-- ACTO 1: Scrollytelling / Slow Reveal de Concentración y Evolución -->
-  <section id="acto1" class="section">
+  <!-- BLOQUE 1: Scrollytelling / Slow Reveal de Concentración y Evolución -->
+  <section id="bloque1" class="section">
     <div class="container">
       <div class="section-header">
-        <span class="act-tag">ACTO I · ¿QUIÉN ACAPARA EL MERCADO RESIDENCIAL?</span>
+        <span class="act-tag">BLOQUE I · ¿QUIÉN ACAPARA EL MERCADO RESIDENCIAL?</span>
         <h2>Una minoría de gestores y fondos controla más de la mitad del parque turístico</h2>
         <p class="section-desc">
-          Frente al relato original de familias compartiendo una segunda vivienda, la desagregación de las carteras por propietario
-          (<code>host_id</code>) muestra una asimetría extrema que se aceleró tras la pandemia de 2020.
+          Frente al relato original de familias compartiendo una segunda vivienda, la agrupación de anuncios por propietario
+          muestra una asimetría importante que fue a más tras la pandemia de 2020.
         </p>
       </div>
 
       <!-- Botonera narrativa (Slow Reveal guiado) -->
-      <div class="story-stepper" role="tablist" aria-label="Pasos narrativos del Acto 1">
+      <div class="story-stepper" role="tablist" aria-label="Pasos narrativos del Bloque 1">
         <button class="step-btn active" data-step="1" type="button">
           <strong>Paso 1. La brecha de propiedad</strong>
           <span>% de anfitriones frente a % de viviendas acaparadas</span>
@@ -102,17 +102,17 @@
         </div>
         <div id="chartAct1" class="echart-box" role="img" aria-label="Gráfico interactivo de concentración del mercado turístico"></div>
         <div class="annotation-bar" id="act1Annotation">
-          <strong>Lectura clave:</strong> Mientras 1.714 particulares representan el <strong>67,5%</strong> de los anfitriones pero apenas suman el <strong>28,2%</strong> de la oferta, solo <strong>56 megatenedores (20+ pisos)</strong> acaparan por sí solos <strong>2.003 viviendas (32,9%)</strong> y 8.317 plazas.
+          <strong>ATENCIÓN:</strong> Mientras 1.714 particulares representan el <strong>67,5%</strong> de los anfitriones pero apenas suman el <strong>28,2%</strong> de la oferta, solo <strong>56 megatenedores (20+ pisos)</strong> acaparan por sí solos <strong>2.003 viviendas (32,9%)</strong> y 8.317 plazas.
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ACTO 2: Laboratorio Geoespacial Calle a Calle (Leaflet + Filtros sincronizados) -->
-  <section id="acto2" class="section bg-alt">
+  <!-- BLOQUE 2: Laboratorio Geoespacial Calle a Calle (Leaflet + Filtros sincronizados) -->
+  <section id="bloque2" class="section bg-alt">
     <div class="container">
       <div class="section-header">
-        <span class="act-tag">ACTO II · IMPACTO ESPACIAL CALLE A CALLE</span>
+        <span class="act-tag">BLOQUE II · IMPACTO ESPACIAL CALLE A CALLE</span>
         <h2>Mapa de doble capa: presión inversora sobre la vulnerabilidad de los distritos</h2>
         <p class="section-desc">
           El fondo colorea cada distrito según el indicador oficial del INE seleccionado; encima, cada punto geolocaliza una de las
@@ -125,7 +125,7 @@
           <label for="selectChoropleth">Capa socioeconómica de fondo (INE):</label>
           <select id="selectChoropleth">
             <option value="ivt" selected>Índice de Vulnerabilidad Turística (0–100)</option>
-            <option value="pobreza">% Población en Riesgo de Pobreza (&lt;40% mediana)</option>
+            <option value="pobreza">Población con ingresos muy bajos (riesgo de pobreza)</option>
             <option value="renta">Renta neta media por persona (€ / año)</option>
             <option value="dias_renta">Esfuerzo local: Días de renta vecinal por 1 noche VFT</option>
           </select>
@@ -188,7 +188,7 @@
               <strong class="p-val" id="pRenta">16.128 €*</strong>
             </div>
             <div class="p-stat">
-              <span class="p-label">Riesgo pobreza (&lt;40% med.)</span>
+              <span class="p-label">Población en riesgo de pobreza</span>
               <strong class="p-val" id="pPobreza">11,7%*</strong>
             </div>
             <div class="p-stat">
@@ -208,11 +208,11 @@
     </div>
   </section>
 
-  <!-- ACTO 3: Hipótesis 1 - Correlación Vulnerabilidad Social vs. Grandes Tenedores -->
-  <section id="acto3" class="section">
+  <!-- BLOQUE 3: Hipótesis 1 - Correlación Vulnerabilidad Social vs. Grandes Tenedores -->
+  <section id="bloque3" class="section">
     <div class="container">
       <div class="section-header">
-        <span class="act-tag">ACTO III · HIPÓTESIS 1: IMPACTO EN ZONAS VULNERABLES</span>
+        <span class="act-tag">BLOQUE III · DE QUÉ VIVEN LOS BARRIOS CON MÁS PISOS TURÍSTICOS</span>
         <h2>El cuadrante de alerta social: Palma-Palmilla, Carretera de Cádiz y Cruz de Humilladero</h2>
         <p class="section-desc">
           Cruzamos el porcentaje de población en riesgo severo de pobreza (eje X) con la cuota de mercado controlada por Grandes Tenedores (eje Y).
@@ -244,15 +244,14 @@
     </div>
   </section>
 
-  <!-- ACTO 4: Hipótesis 2 - Estructura de Ingresos (Salarios vs. Pensiones vs. Rentas de Capital) -->
-  <section id="acto4" class="section bg-alt">
+  <!-- BLOQUE 4: Hipótesis 2 - Estructura de Ingresos (Salarios vs. Pensiones vs. Rentas de Capital) -->
+  <section id="bloque4" class="section bg-alt">
     <div class="container">
       <div class="section-header">
-        <span class="act-tag">ACTO IV · HIPÓTESIS 2: DESPLAZAMIENTO Y ESTRUCTURA DE INGRESOS</span>
+        <span class="act-tag">BLOQUE IV · HIPÓTESIS 2: DESPLAZAMIENTO Y ESTRUCTURA DE INGRESOS</span>
         <h2>El matiz demográfico: no quedan barrios de pensionistas, sino economías rentistas y expansión hacia barrios obreros</h2>
         <p class="section-desc">
-          Planteamos inicialmente si la presión turística se correlacionaba con una mayor dependencia de pensiones. Los datos del INE revelan un fenómeno más profundo:
-          allí donde arrasa la vivienda turística cae en picado el peso de los <strong>salarios</strong> (<em>r = -0,59</em>), pero lo que crece no son las pensiones (<em>r = 0,00</em>), sino las <strong>rentas no salariales (capital, alquileres y actividades empresariales, <em>r = +0,53</em>)</strong>.
+        Al cruzar el volumen de pisos turísticos con el origen de los ingresos por distrito, el patrón resulta distinto al esperado. En las zonas con más viviendas turísticas no aumenta el peso de las pensiones, sino que retroceden los <strong>salarios</strong> mientras ganan terreno las <strong>rentas no salariales</strong> (capital, alquileres y actividades empresariales).
         </p>
       </div>
 
@@ -275,7 +274,7 @@
       <div>
         <h4>Metodología de Curado y Rigor Analítico</h4>
         <ul>
-          <li><strong>Fuentes:</strong> <em>Inside Airbnb</em> Málaga (scraping validado) fusionado por distrito administrativo con el <em>Atlas de Distribución de Renta de los Hogares</em> del INE (tablas 31106, 31107 y 31111, último corte disponible).</li>
+          <li><strong>Fuentes:</strong> <em>Inside Airbnb</em> Málaga fusionado por distrito administrativo con el <em>Atlas de Distribución de Renta de los Hogares</em> del INE (tablas 31106, 31107 y 31111). El indicador de <em>población con ingresos muy bajos (riesgo de pobreza)</em> corresponde al porcentaje de residentes con ingresos por unidad de consumo inferiores al 40 % de la mediana nacional.</li>
           <li><strong>Criterios de depuración (6.086 registros finales):</strong> Exclusión de habitaciones privadas/compartidas, eliminación de anuncios fantasma (<code>availability_365 = 0</code>), filtrado estricto de corta estancia (<code>minimum_nights &lt; 30</code>) y reparación geométrica decimal de coordenadas.</li>
           <li><strong>Limitaciones declaradas:</strong> Sesgo de plataforma única (no incluye oferta exclusiva en Booking/Vrbo ni economía sumergida) y agregación socioeconómica a nivel de distrito (11 unidades), lo que atenúa variaciones intramunicipales por sección censal.</li>
         </ul>
@@ -283,7 +282,7 @@
       <div>
         <h4>Decisiones Visuales y Accesibilidad</h4>
         <ul>
-          <li><strong>Paleta accesible (Daltonismo):</strong> Codificación cromática basada en la escala <em>Okabe-Ito</em> y rampas secuenciales perceptualmente uniformes (evitando contrastes rojo-verde ambiguos), más botón interactivo de <strong>Alto Contraste</strong>.</li>
+          <li><strong>Accesibilidad visual:</strong> Paleta adaptada para personas con daltonismo (<em>Okabe-Ito</em>) y degradados progresivos que evitan contrastes confusos, más botón interactivo de <strong>Alto Contraste</strong>.</li>
           <li><strong>Arquitectura abierta:</strong> Desarrollado con HTML5, CSS3, <em>Apache ECharts 5</em> y <em>Leaflet</em> bajo licencia abierta MIT, ejecutable tanto en servidor local como en GitHub Pages sin registro.</li>
           <li><strong>Autoría:</strong> Francisco Javier Luque Borrego · Máster Universitario en Ingeniería Informática (UOC) · Asignatura: Visualización de Datos.</li>
         </ul>
