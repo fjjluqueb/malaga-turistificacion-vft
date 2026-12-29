@@ -270,9 +270,9 @@
     scrollWheelZoom: false
   }).setView([36.722, -4.425], 12);
 
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
-    attribution: '&copy; OpenStreetMap &copy; CARTO | Datos: Inside Airbnb & INE',
-    maxZoom: 18
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> | Datos: Inside Airbnb &amp; INE',
+    maxZoom: 19
   }).addTo(map);
 
   const canvasRenderer = L.canvas({ padding: 0.4 });
@@ -304,7 +304,7 @@
   function renderLegend() {
     const labels = {
       ivt: ["Índice Vulnerabilidad Turística", "12,5 (Bajo)", "94,1 (Crítico)"],
-      pobreza: ["% Riesgo de Pobreza (<40% med.)", "6,8%", "16,4%"],
+      pobreza: ["Población con ingresos muy bajos", "6,8%", "16,4%"],
       renta: ["Vulnerabilidad por Renta Media", "22.048 € (Alta)", "12.290 € (Baja)"],
       dias_renta: ["Esfuerzo local por 1 noche VFT", "2,1 días", "6,8 días"]
     };
@@ -343,7 +343,7 @@
         layer.bindTooltip(
           `<strong>Distrito: ${d.distrito}</strong><br/>` +
             `VFT activas: <strong>${fmtInt(d.vft)}</strong> (${fmtDec(d.pct_gt)}% Gran Tenedor)<br/>` +
-            `Renta media: <strong>${fmtInt(d.renta)} €</strong> | Pobreza: <strong>${fmtDec(d.pobreza)}%</strong><br/>` +
+            `Renta media: <strong>${fmtInt(d.renta)} €</strong> | Ingresos muy bajos (&lt;40% mediana): <strong>${fmtDec(d.pobreza)}%</strong><br/>` +
             `Índice Vulnerabilidad: <strong>${fmtDec(d.ivt)} / 100</strong>`,
           { sticky: true }
         );
@@ -547,7 +547,7 @@
       grid: { left: 58, right: 32, top: 30, bottom: 48 },
       xAxis: {
         type: "value",
-        name: "% Población en Riesgo de Pobreza (<40% mediana)",
+        name: "% Población con ingresos muy bajos (riesgo de pobreza)",
         nameLocation: "middle",
         nameGap: 30,
         min: 5,
