@@ -61,7 +61,7 @@
       act1Sub.textContent =
         "Comparativa al 100% entre propietarios únicos (n = 2.540) y viviendas completas operadas (n = 6.086).";
       act1Ann.innerHTML =
-        "<strong>Lectura clave:</strong> Mientras 1.714 particulares representan el <strong>67,5%</strong> de los anfitriones pero apenas el <strong>28,2%</strong> de las viviendas, solo <strong>56 megatenedores (20+ pisos, el 2,2% de propietarios)</strong> acaparan <strong>2.003 viviendas (32,9%)</strong>.";
+        "<strong>ATENCIÓN:</strong> Mientras 1.714 particulares representan el <strong>67,5%</strong> de los anfitriones pero apenas el <strong>28,2%</strong> de las viviendas, solo <strong>56 megatenedores (20+ pisos, el 2,2% de propietarios)</strong> acaparan <strong>2.003 viviendas (32,9%)</strong>.";
 
       const cats = [
         "% de Viviendas VFT\n(6.086 pisos)",
@@ -204,7 +204,7 @@
       act1Sub.textContent =
         "Precio mediano por noche (€) según el tramo de cartera del propietario en Málaga.";
       act1Ann.innerHTML =
-        "<strong>Tensión inflacionaria:</strong> Los fondos y gestoras con 20 o más viviendas operan con sistemas dinámicos de precios (<em>Revenue Management</em>), situando la mediana en <strong>183,0 €/noche</strong> frente a los 148–152 €/noche de pequeños propietarios y particulares.";
+        "<strong>ATENCIÓN:</strong> Los fondos y gestoras con 20 o más viviendas operan con sistemas dinámicos de precios (<em>Revenue Management</em>), situando la mediana en <strong>183,0 €/noche</strong> frente a los 148–152 €/noche de pequeños propietarios y particulares.";
 
       const tiers = DATA.meta.tiers;
       chartAct1.setOption(
