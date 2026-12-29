@@ -5,8 +5,12 @@
 **Asignatura:** Visualización de Datos — Práctica Final (Parte II)  
 **Licencia:** MIT (Código abierto)
 
+## Acceso a la visualización
+- **Web interactiva (GitHub Pages):** https://fjjluqueb.github.io/malaga-turistificacion-vft/
+- **Repositorio de código:** https://github.com/fjjluqueb/malaga-turistificacion-vft/
+
 ## Descripción del proyecto
-Aplicación web de periodismo de datos (*Scrollytelling* + Laboratorio Geoespacial Interactivo) que analiza las **6.086 viviendas completas activas de corta estancia** en Málaga (*Inside Airbnb*) cruzadas con los indicadores socioeconómicos oficiales del *Atlas de Distribución de Renta de los Hogares* del **INE** (Renta neta media, Riesgo de pobreza severa y Estructura de ingresos por salarios, pensiones y capital).
+Aplicación web de visualización de datos (*Scrollytelling* + Laboratorio Geoespacial Interactivo) que analiza las **6.086 viviendas completas activas de corta estancia** en Málaga (*Inside Airbnb*) cruzadas con los indicadores socioeconómicos oficiales del *Atlas de Distribución de Renta de los Hogares* del **INE** (Renta neta media, Riesgo de pobreza severa y Estructura de ingresos por salarios, pensiones y capital).
 
 ## Cómo ejecutar en un servidor web local
 1. Descomprime la carpeta del proyecto.
